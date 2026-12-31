@@ -19,4 +19,4 @@ Colab Notebook: https://colab.research.google.com/drive/1qoxa2r8m0Zf4WbaiZeRBYF4
 
 ## Run
 1. Open the Colab notebook and run all cells top-to-bottom.
-2. Optional dashboard: `streamlit run app.py`
+2. Section 12 launches the interactive **Gradio** dashboard directly inside Colab (and prints a shareable link).
